@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title: "WattWise - Track Your Energy Usage",
   description:
     "Calculate daily energy costs and CO₂ emissions for household appliances in Bangladesh. Save money and reduce your carbon footprint.",
-  generator: "v0.app",
+  applicationName: "WattWise",
 }
 
 export default function RootLayout({
